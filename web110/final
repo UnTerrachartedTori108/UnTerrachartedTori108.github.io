@@ -1,1 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Project</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #111;
+    }
 
+    h1 {
+      color: white;
+      font-size: 4rem;
+      text-align: center;
+      margin: 0;
+      padding: 1rem;
+    }
+  </style>
+</header>
+<body>
+  <h1>Final Project</h1>
+</body>
+</html>
