@@ -32,17 +32,35 @@
       height: auto;
     }
 
-    .corner-image {
+    .css-container {
       max-width: 300px;
-      width: auto;
+      width: 90%;
       margin: 10px 0 20px 5%;
       align-self: flex-start;
+      text-align: center;
+    }
+
+    .css-container img {
+      width: 100%;
+      display: block;
+    }
+
+    .css-label {
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 8px 0 0;
     }
   </style>
 </head>
 <body>
   <h1>Internet Fundamentals Topics</h1>
-  <img class="corner-image" src="CSS.PNG" alt="CSS">
+
+  <div class="css-container">
+    <img src="CSS.PNG" alt="CSS">
+    <p class="css-label">CSS</p>
+  </div>
+
   <img src="1. Introduction.png" alt="Introduction">
 </body>
 </html>
