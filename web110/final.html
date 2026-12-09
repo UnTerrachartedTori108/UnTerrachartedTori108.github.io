@@ -32,35 +32,67 @@
       height: auto;
     }
 
-    .css-container {
-      max-width: 300px;
+    .topics-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 20px;
       width: 90%;
-      margin: 10px 0 20px 5%;
-      align-self: flex-start;
+      max-width: 1100px;
+      margin: 10px auto 20px;
+    }
+
+    .topic-container {
+      max-width: 300px;
+      width: 300px;
+      margin: 0;
       text-align: center;
     }
 
-    .css-container img {
+    .topic-container img {
       width: 100%;
       display: block;
     }
 
-    .css-label {
+    .topic-label {
       color: white;
       font-size: 1.5rem;
       font-weight: bold;
       margin: 8px 0 0;
+    }
+
+    @media (max-width: 700px) {
+      .topics-row {
+        flex-direction: column;
+        align-items: center;
+      }
     }
   </style>
 </head>
 <body>
   <h1>Internet Fundamentals Topics</h1>
 
-  <div class="css-container">
-    <a href="./assignment10.html" target="_blank" rel="noopener noreferrer">
-      <img src="CSS.PNG" alt="CSS">
-    </a>
-    <p class="css-label">CSS</p>
+  <div class="topics-row">
+    <div class="topic-container">
+      <a href="./assignment10.html" target="_blank" rel="noopener noreferrer">
+        <img src="CSS.PNG" alt="CSS">
+      </a>
+      <p class="topic-label">CSS</p>
+    </div>
+
+    <div class="topic-container">
+      <a href="#">
+        <img src="Communications.PNG" alt="Communications">
+      </a>
+      <p class="topic-label">Communications</p>
+    </div>
+
+    <div class="topic-container">
+      <a href="#">
+        <img src="Databases.PNG" alt="Databases">
+      </a>
+      <p class="topic-label">Databases</p>
+    </div>
   </div>
 
   <img src="1. Introduction.png" alt="Introduction">
